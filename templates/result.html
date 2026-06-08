@@ -1,0 +1,12 @@
+<h2>Result</h2>
+<p>Score: {{ score }} / {{ total }}</p>
+<table border='1'>
+{% for r in report %}
+<tr>
+<td>{{ r.q }}</td>
+<td>{{ r.marked }}</td>
+<td>{{ r.correct }}</td>
+<td>{{ r.status }}</td>
+</tr>
+{% endfor %}
+</table>

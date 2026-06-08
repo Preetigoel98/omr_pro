@@ -1,0 +1,6 @@
+<h2>Upload OMR Sheet</h2>
+<form method='post' enctype='multipart/form-data'>
+{% csrf_token %}
+<input type='file' name='image'>
+<button type='submit'>Scan</button>
+</form>
